@@ -35,7 +35,9 @@ const talal = {
 ### 🧠 Intelligent Data Assistant
 Final Year Project, built with Python, Streamlit, Scikit-learn, and Sentence Transformers — co-developed with M. Basil Khan, supervised by Mam Rubab Wafa.
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Talalwaheed&repo=Data-Assistant-for-MS-Excel&theme=radical&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=3B82F6&text_color=c9d1d9" />
+![Repo](https://img.shields.io/badge/Repo-Data--Assistant--for--MS--Excel-8B5CF6?style=flat-square&logo=github&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
 | Problem | Approach | Result |
 |---|---|---|
@@ -48,7 +50,9 @@ Final Year Project, built with Python, Streamlit, Scikit-learn, and Sentence Tra
 ### 🌍 Geopolitical News Chatbot
 A GraphRAG-powered chatbot for exploring geopolitical news, built with Microsoft GraphRAG, MongoDB, and Google Gemini 2.0 Flash.
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Talalwaheed&repo=Geopolitical-News-chatbot&theme=radical&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=3B82F6&text_color=c9d1d9" />
+![Repo](https://img.shields.io/badge/Repo-Geopolitical--News--chatbot-8B5CF6?style=flat-square&logo=github&logoColor=white)
+![GraphRAG](https://img.shields.io/badge/Microsoft%20GraphRAG-3B82F6?style=flat-square&logo=microsoft&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
 | Problem | Approach | Result |
 |---|---|---|
@@ -61,7 +65,10 @@ A GraphRAG-powered chatbot for exploring geopolitical news, built with Microsoft
 ### 📋 Collaborative Kanban Board
 A full-stack Kanban board cloning the ClickUp board view, dark theme, with a complete backend.
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Talalwaheed&repo=Collaborative-Kanban-Board&theme=radical&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=3B82F6&text_color=c9d1d9" />
+![Repo](https://img.shields.io/badge/Repo-Collaborative--Kanban--Board-8B5CF6?style=flat-square&logo=github&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
 | Problem | Approach | Result |
 |---|---|---|
