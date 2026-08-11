@@ -10,7 +10,7 @@
 
 </div>
 
-I work at the intersection of data analysis, machine learning, and applied AI — turning real-world data into models and tools that get used, not just notebook exercises.
+I'm a Data Science grad from the University of Haripur, and honestly what I like most is taking messy, real-world data — news, customer records, network logs — and figuring out how to turn it into something people can actually use, instead of just another notebook that ends up unused. Lately that's meant building LLM and GraphRAG-based systems that can actually reason over unstructured data, not just classify or predict.
 
 <br>
 
