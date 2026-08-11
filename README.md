@@ -18,7 +18,7 @@ I work at the intersection of data analysis, machine learning, and applied AI �
 
 <br>
 
-**🌍 Geopolitical News Chatbot**
+**Geopolitical News Chatbot**
 An LLM-powered chatbot that answers natural-language questions about global events, reasoning over a knowledge graph built from geopolitical news rather than isolated text chunks.
 
 `Python` `Microsoft GraphRAG` `MongoDB` `Google Gemini 2.0 Flash`
@@ -31,7 +31,7 @@ An LLM-powered chatbot that answers natural-language questions about global even
 
 <br>
 
-**🧠 Intelligent Data Assistant**  *— Final Year Project*
+**Intelligent Data Assistant**  *— Final Year Project*
 A no-code data analysis platform that lets users clean, visualize, and model any dataset through natural-language prompts instead of writing code.
 
 `Python` `Streamlit` `Scikit-learn` `Sentence Transformers`
@@ -40,12 +40,11 @@ A no-code data analysis platform that lets users clean, visualize, and model any
 |---|---|---|
 | Making data analysis accessible without requiring users to write code | Scikit-learn pipelines combined with Sentence Transformers for semantic understanding, served through Streamlit — 21 built-in commands spanning exploration, cleaning, visualization, clustering, and predictive ML | A working assistant that lets users query and analyze data without writing code |
 
-Co-developed with M. Basil Khan · Supervised by Mam Rubab Wafa
 [**View Repository →**](https://github.com/Talalwaheed/Data-Assistant-for-MS-Excel)
 
 <br>
 
-**📋 Collaborative Kanban Board**
+**Collaborative Kanban Board**
 A full-stack task management app cloning ClickUp's board view, built end-to-end.
 
 `React` `Node.js` `Express` `MongoDB`
