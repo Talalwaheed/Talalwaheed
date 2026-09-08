@@ -6,11 +6,15 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-talal-bin-waheed)
 [![Email](https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:waheedtalal733@gmail.com)
-[![Open to Work](https://img.shields.io/badge/Open%20to-Data%20Scientist%20%2F%20Analyst%20roles-2E7D32?style=flat-square)](https://www.linkedin.com/in/muhammad-talal-bin-waheed)
+
 
 </div>
 
-I'm a Data Science grad from the University of Haripur, and honestly what I like most is taking messy, real-world data — news, customer records, network logs — and figuring out how to turn it into something people can actually use, instead of just another notebook that ends up unused. Lately that's meant building LLM and GraphRAG-based systems that can actually reason over unstructured data, not just classify or predict.
+I’m a Data Science graduate with a strong interest in data analytics, machine learning, and building practical solutions from real-world data. I enjoy working with Python, SQL, Power BI, and modern data tools to clean and transform data, uncover meaningful patterns, develop predictive models, and turn complex information into clear, actionable insights.
+
+Through internships and academic projects, I’ve worked on customer retention, predictive modeling, data visualization, ETL pipelines, NLP, and business analytics. My experience includes working with telecom customer data, developing churn prediction models, automating data workflows, and building interactive dashboards. I’m particularly interested in opportunities where I can combine analytical thinking, technical skills, and problem-solving to help organizations make better decisions through data and create meaningful, measurable impact.
+
+
 
 <br>
 
